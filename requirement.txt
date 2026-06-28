@@ -1,0 +1,7 @@
+langchain
+deepagents
+langgraph
+langchain-openai
+langchain-groq
+ipykernel
+langchain-community
